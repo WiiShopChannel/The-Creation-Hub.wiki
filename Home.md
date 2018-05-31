@@ -1,5 +1,5 @@
 # Creation Bot Lite
-Creation Bot Lite is a Discordia bot created by user Dappy. It is under the framework discordia-commands made by [Flamanis](https://github.com/Flamanis), linked [here](https://github.com/Flamanis/Discordia-Commands)
+Creation Bot Lite is a Discordia bot created by user Dappy. It is under the framework discordia-commands made by [Flamanis](https://github.com/Flamanis), linked [here](https://github.com/Flamanis/Discordia-Commands).
 * * *
 Commands - 
 
