@@ -11,5 +11,5 @@ Roll a dice. Example: c!roll 1d20 1d20 1d20
 
 #### - **c!ping**
 Gives the bot's ping in milliseconds.
-### More commands to be added soon.
+## More commands to be added soon.
 
